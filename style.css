@@ -61,20 +61,8 @@ p {
     border-radius: 5px;
 }
 
-#reg-form {
-    position: fixed;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    width: 350px;
-    padding: 25px;
-    background: #ffffff;
-    border: 1px solid #ccc;
-    border-radius: 10px;
-    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
-    z-index: 1000; 
-
-    display: none; 
+#spacer {
+    height: 1200px; 
 }
 
 a#open-form-btn {
@@ -98,12 +86,24 @@ a#open-form-btn:hover {
     background-color: #357ABD;
 }
 
-#reg-form:target {
-    display: block;
+#reg-form {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 350px;
+    padding: 25px;
+    background: #ffffff;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    z-index: 1000; 
+
+    display: none; 
 }
 
-#spacer {
-    height: 1200px; 
+#reg-form:target {
+    display: block;
 }
 
 a#close-form-btn {
